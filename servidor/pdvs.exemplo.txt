@@ -1,0 +1,4 @@
+# Um PDV por linha: IP ou nome do computador. Texto depois de # e ignorado.
+# O numero do caixa e lido do proprio PDV (IntegracaoDB.ini).
+# 192.168.1.21   # caixa 1
+# 192.168.1.22   # caixa 2
